@@ -380,6 +380,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 
 ### Thinking & Knowledge Management
 - [thinking-tree](https://github.com/CoralLips/thinking-tree)
+- [COG Second Brain](https://github.com/huytieu/COG-second-brain) - Self-evolving Obsidian second brain plugin with 49 skills, 10 worker and verifier agents, and a people CRM
 
 ### Companion Apps & Tools
 - [Onepilot](https://onepilotapp.com) — iOS app to SSH into remote servers and run Claude Code from your phone
